@@ -121,7 +121,7 @@ void Game::CheckCollision()
 
 			break;
 		}
-	}
+	} 
 
 	// TODO #6 - If no bricks remain, pause ball and display (render) victory text with R to reset
 
